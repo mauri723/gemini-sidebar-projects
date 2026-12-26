@@ -1,0 +1,70 @@
+====================================================
+  GEMINI SIDEBAR PROJECTS - ULTRA SIMPLE INSTALL GUIDE
+====================================================
+
+What does this extension do?
+It lets you organize your Google Gemini chats into folders
+("Projects") directly in the sidebar—100% locally in your
+browser, with no API key required.
+
+Works on: Brave, Google Chrome, Chromium, Microsoft Edge,
+Vivaldi, and Opera (Linux, Windows, and macOS).
+
+
+----------------------------------------------------
+  STEP-BY-STEP INSTALLATION (takes 1 minute)
+----------------------------------------------------
+
+1. UNZIP THE FILE
+   - Right-click the .zip file and choose "Extract here" /
+     "Extract All..." (on Linux you can also run:
+     unzip gemini-sidebar-projects-v1.0.0.zip).
+   - Keep the extracted folder in a permanent place (such as
+     ~/.local/share/ on Linux or Documents on Windows/macOS).
+     Do not delete it after installing—your browser reads it
+     from there.
+
+2. OPEN YOUR BROWSER'S EXTENSIONS PAGE
+   Type in the address bar and press Enter:
+   - Brave:    brave://extensions/
+   - Chrome:   chrome://extensions/
+   - Chromium: chrome://extensions/
+   - Edge:     edge://extensions/
+   - Vivaldi:  vivaldi://extensions/
+   - Opera:    opera://extensions/
+
+3. ENABLE "DEVELOPER MODE"
+   - Turn on the "Developer mode" switch (top-right in
+     Brave/Chrome/Chromium, or left sidebar in Edge).
+
+4. LOAD THE FOLDER
+   - Click "Load unpacked".
+   - Select the extracted "gemini-sidebar-projects" folder
+     (the one containing manifest.json).
+
+5. DONE!
+   - Open or reload https://gemini.google.com
+   - You will see the "Projects" section in your sidebar.
+
+
+----------------------------------------------------
+  QUICK USAGE
+----------------------------------------------------
+
+- Create folder: click "+" next to "Projects".
+- Move a chat into a folder: drag & drop it onto a folder,
+  or hover a chat and click the folder icon.
+- Pin a chat to the top: hover a chat inside a folder and
+  click the pin icon on the left.
+- New chat in a folder: click the pencil icon on a folder
+  and send your first message.
+- Settings, language & backup: click the extension icon in
+  your browser toolbar.
+
+
+----------------------------------------------------
+  UNINSTALL
+----------------------------------------------------
+
+Go back to chrome://extensions/ (or brave://extensions/) and
+click "Remove". It never deletes your real Gemini chats.

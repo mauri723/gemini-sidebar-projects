@@ -1,0 +1,67 @@
+====================================================
+  GEMINI PROYECTOS - GUIA ULTRA SIMPLE DE INSTALACION
+====================================================
+
+Que hace esta extension?
+Te permite organizar tus chats de Google Gemini en carpetas
+("Proyectos") directamente en la barra lateral, sin pagar API
+y guardando todo de forma 100% privada en tu navegador.
+
+Funciona en: Brave, Google Chrome, Chromium, Microsoft Edge, Opera y Vivaldi
+(compatible con Windows, Linux y macOS).
+
+
+----------------------------------------------------
+  PASO A PASO PARA INSTALAR (toma 1 minuto)
+----------------------------------------------------
+
+1. DESCOMPRIME EL ARCHIVO ZIP
+   - En Windows/macOS/Linux: haz clic derecho sobre el archivo .zip
+     y elige "Extraer aqui" / "Extraer todo..." (en Linux tambien
+     puedes ejecutar: unzip gemini-sidebar-projects-v1.0.0.zip).
+   - Guardalo en una carpeta que NO vayas a borrar (por ejemplo
+     en Documentos o ~/.local/share/), porque el navegador la lee
+     desde ahi.
+
+2. ABRE LA PAGINA DE EXTENSIONES DE TU NAVEGADOR
+   Escribe en la barra de direcciones y presiona Enter:
+   - En Brave:    brave://extensions/
+   - En Chrome:   chrome://extensions/
+   - En Chromium: chrome://extensions/
+   - En Edge:     edge://extensions/
+
+3. ACTIVA EL "MODO DE DESARROLLADOR"
+   - Busca el interruptor llamado "Modo de desarrollador"
+     (arriba a la derecha en Brave/Chrome, o a la izquierda en Edge)
+     y activalo.
+
+4. CARGA LA CARPETA
+   - Haz clic en el boton "Cargar descomprimida" (o "Load unpacked").
+   - Selecciona la carpeta "gemini-sidebar-projects"
+     (la que contiene el archivo manifest.json).
+
+5. LISTO!
+   - Abre o recarga https://gemini.google.com
+   - Veras la seccion "Proyectos" en tu barra lateral.
+
+
+----------------------------------------------------
+  COMO USARLA RAPIDAMENTE
+----------------------------------------------------
+
+- Crear carpeta: clic en el "+" junto a "Proyectos".
+- Mover un chat a una carpeta: arrastralo desde tu lista de chats
+  hasta la carpeta, o usa el icono de carpeta al pasar el mouse.
+- Crear un chat dentro de una carpeta: haz clic en el icono de
+  lapiz (editar) de esa carpeta y envia tu primer mensaje.
+- Opciones y respaldo: haz clic en el icono de la extension en
+  la barra superior del navegador para exportar/importar tus
+  carpetas en un archivo JSON.
+
+
+----------------------------------------------------
+  DESINSTALAR
+----------------------------------------------------
+
+Vuelve a brave://extensions/ (o chrome://extensions/) y haz clic
+en "Quitar". No borra ninguno de tus chats reales de Gemini.

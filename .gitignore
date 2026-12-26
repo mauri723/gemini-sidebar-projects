@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build / Packaging artifacts
+*.zip
+*.crx
+*.pem
+dist/
+
+# Personal backups
+*backup*.json

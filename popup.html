@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemini Sidebar Projects</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <img src="icons/icon48.png" alt="Gemini Sidebar Projects" class="logo" />
+      <div>
+        <h1 data-i18n="popupTitle">Gemini Sidebar Projects</h1>
+        <p class="subtitle" data-i18n="popupSubtitle">Local organization for Google Gemini</p>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span class="stat-value" id="stat-projects">0</span>
+        <span class="stat-label" data-i18n="popupStatProjects">Projects</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="stat-chats">0</span>
+        <span class="stat-label" data-i18n="popupStatChats">Organized chats</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <label class="toggle-row">
+        <div>
+          <span class="toggle-title" data-i18n="popupHideRecentsTitle">Hide in main list</span>
+          <span class="toggle-desc" data-i18n="popupHideRecentsDesc">Chats moved to a project are hidden from the bottom list</span>
+        </div>
+        <input type="checkbox" id="opt-hide-recents" />
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="toggle-row">
+        <div>
+          <span class="toggle-title" data-i18n="popupQuickBtnTitle">Quick folder button</span>
+          <span class="toggle-desc" data-i18n="popupQuickBtnDesc">Show folder icon when hovering over a chat in the list</span>
+        </div>
+        <input type="checkbox" id="opt-quick-btn" />
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="toggle-row">
+        <div>
+          <span class="toggle-title" data-i18n="popupThinkingSliderTitle">Thinking level slider</span>
+          <span class="toggle-desc" data-i18n="popupThinkingSliderDesc">Replace the submenu with an inline slider in the model picker</span>
+        </div>
+        <input type="checkbox" id="opt-thinking-slider" />
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="toggle-row">
+        <div>
+          <span class="toggle-title" data-i18n="popupSyncTitle">Browser sync</span>
+          <span class="toggle-desc" data-i18n="popupSyncDesc">Mirror folders to your browser synced storage</span>
+        </div>
+        <input type="checkbox" id="opt-sync" />
+      </label>
+
+      <div class="divider"></div>
+
+      <div class="toggle-row">
+        <div>
+          <span class="toggle-title" data-i18n="popupLanguageTitle">Language</span>
+          <span class="toggle-desc" data-i18n="popupLanguageDesc">Auto detects Gemini or browser language</span>
+        </div>
+        <select id="opt-language" class="lang-select" aria-label="Language">
+          <option value="auto" data-i18n="popupLangAuto">Auto</option>
+          <option value="en" data-i18n="popupLangEn">English</option>
+          <option value="es" data-i18n="popupLangEs">Español</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button type="button" id="btn-open-gemini" class="btn btn-primary" data-i18n="popupOpenGemini">Open Google Gemini</button>
+      <div class="backup-row">
+        <button type="button" id="btn-export" class="btn btn-secondary" data-i18n="popupExport">Export backup</button>
+        <button type="button" id="btn-import" class="btn btn-secondary" data-i18n="popupImport">Import backup</button>
+        <input type="file" id="file-import" accept="application/json,.json" hidden />
+      </div>
+    </section>
+
+    <p class="status" id="status-msg" aria-live="polite"></p>
+    <p class="footer-note" data-i18n="popupFooter">100% local in your browser · No API or external servers</p>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

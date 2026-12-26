@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "Gemini Proyectos",
+    "description": "Nombre de la extensión mostrado en el navegador"
+  },
+  "extDescription": {
+    "message": "Organiza tus chats de Google Gemini en carpetas y proyectos directamente en la barra lateral. 100% local y privado.",
+    "description": "Descripción de la extensión mostrada en el navegador"
+  }
+}
